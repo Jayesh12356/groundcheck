@@ -1,0 +1,3 @@
+- Support will email a tracking link for approved replacements.
+- The express replacement fee is exactly $12.
+- Support will email a prepaid shipping label for approved replacements.

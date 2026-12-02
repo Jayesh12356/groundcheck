@@ -1,0 +1,189 @@
+:root {
+  --gc-ink: #171730;
+  --gc-muted: #54566f;
+  --gc-line: #e5e5f0;
+  --gc-surface: #fff;
+  --gc-accent: #6345d4;
+  --gc-shadow: 0 12px 34px rgb(31 24 69 / 6%);
+}
+
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stAppDeployButton"] { display: none; }
+[data-testid="stMainBlockContainer"] {
+  max-width: 75rem;
+  padding: 2.9rem clamp(1rem, 4vw, 3rem) 3rem;
+}
+
+.gc-brand {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin-bottom: .35rem;
+  color: var(--gc-ink);
+  font-size: 1.14rem;
+  font-weight: 760;
+  letter-spacing: -.025em;
+}
+.gc-brand span {
+  display: grid;
+  place-items: center;
+  width: 2.15rem;
+  height: 2.15rem;
+  border-radius: .75rem;
+  background: linear-gradient(145deg, #7859e8, #5034bc);
+  color: white;
+  box-shadow: 0 5px 12px rgb(85 56 188 / 26%);
+}
+
+.gc-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(1.65rem, 4vw, 2.65rem);
+  border: 1px solid #e4def9;
+  border-radius: 1.65rem;
+  background: radial-gradient(ellipse at 100% 115%, #d6f2f0, transparent 52%),
+              linear-gradient(116deg, #fff 6%, #f1edff 60%, #e7e0ff 100%);
+}
+.gc-hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: clamp(15rem, 35vw, 29rem);
+  aspect-ratio: 1;
+  top: -62%;
+  right: -4%;
+  border: 1px solid rgb(105 73 210 / 20%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2.1rem rgb(109 80 205 / 6%), 0 0 0 4.2rem rgb(109 80 205 / 5%);
+  pointer-events: none;
+}
+.gc-hero h1 {
+  margin: 0;
+  padding: 0;
+  color: var(--gc-ink);
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  font-weight: 780;
+  line-height: 1.05;
+  letter-spacing: -.06em;
+}
+.gc-hero strong { color: #5737bc; font-weight: inherit; }
+.gc-hero p { max-width: 40rem; margin: 1rem 0 0; color: var(--gc-muted); line-height: 1.62; }
+
+.st-key-gc_workspace {
+  padding: clamp(.9rem, 3vw, 1.5rem);
+  border: 1px solid var(--gc-line);
+  border-radius: 1.35rem;
+  background: var(--gc-surface);
+  box-shadow: var(--gc-shadow);
+}
+.st-key-gc_workspace_header h3, .st-key-gc_report_header h3 {
+  font-size: 1.4rem;
+  letter-spacing: -.035em;
+}
+.st-key-gc_workspace textarea {
+  padding: .8rem;
+  background: #f8f8fd;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.st-key-gc_workspace [data-baseweb="select"] > div { background: #f5f3fc; }
+.st-key-gc_workspace button, .st-key-gc_report_header button {
+  min-height: 2.75rem;
+  border-radius: .72rem;
+  font-weight: 650;
+}
+.st-key-gc_workspace [data-testid="stBaseButton-primary"] {
+  min-width: 8.5rem;
+  background: linear-gradient(135deg, #6747d7, #5337bb);
+  box-shadow: 0 5px 12px rgb(83 55 187 / 23%);
+}
+.st-key-gc_workspace [data-testid="stBaseButton-primary"]:hover { filter: brightness(.93); }
+
+.supported { --gc-state: #16734f; --gc-tint: #e6f6ee; --gc-fill: #2ca374; }
+.unsupported { --gc-state: #805000; --gc-tint: #fff3d9; --gc-fill: #db9d28; }
+.contradicted { --gc-state: #a12b43; --gc-tint: #fcebf0; --gc-fill: #d75470; }
+
+.gc-metrics {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(4, minmax(0, 1fr));
+  gap: .75rem;
+  margin: 0;
+}
+.gc-metric, .gc-distribution, .gc-claim {
+  min-width: 0;
+  border: 1px solid var(--gc-line);
+  border-radius: 1rem;
+  background: var(--gc-surface);
+  box-shadow: var(--gc-shadow);
+}
+.gc-metric {
+  position: relative;
+  padding: clamp(.68rem, 2vw, 1.1rem);
+}
+.gc-metric dt { color: var(--gc-muted); font-size: .84rem; font-weight: 650; overflow-wrap: anywhere; }
+.gc-metric dd {
+  margin: .3rem 0 0;
+  font-size: clamp(1.55rem, 3.5vw, 2.2rem);
+  font-weight: 750;
+  line-height: 1.1;
+  letter-spacing: -.055em;
+  font-variant-numeric: tabular-nums;
+}
+.gc-score { background: linear-gradient(135deg, #6747d7, #4b30af); border-color: transparent; }
+.gc-score dt, .gc-score dd { color: white; }
+.gc-dot {
+  display: block;
+  position: absolute;
+  right: .75rem;
+  bottom: .82rem;
+  width: .48rem;
+  height: .48rem;
+  border-radius: 50%;
+  background: var(--gc-fill);
+}
+.gc-distribution, .gc-claim { padding: clamp(.9rem, 2.7vw, 1.35rem); }
+.gc-distribution p { margin: 0 0 .65rem; color: var(--gc-muted); font-size: .86rem; font-weight: 650; }
+.gc-bar { display: flex; overflow: hidden; height: .58rem; border-radius: 1rem; }
+.gc-bar span { flex-basis: 0; background: var(--gc-fill); }
+.gc-claim { border-inline-start: .25rem solid var(--gc-fill); overflow-wrap: anywhere; }
+.gc-verdict {
+  display: inline-flex;
+  align-items: center;
+  gap: .32rem;
+  background: var(--gc-tint);
+  color: var(--gc-state);
+  border-radius: 1rem;
+  padding: .27rem .62rem;
+  font-size: .79rem;
+  font-weight: 720;
+}
+.gc-claim h3 { margin: .7rem 0 .32rem; padding: 0; font-size: 1.13rem; line-height: 1.4; }
+.gc-claim .gc-explanation, .gc-claim .gc-note { margin: 0; color: var(--gc-muted); font-size: .94rem; line-height: 1.52; }
+.gc-claim .gc-note { margin-top: .7rem; }
+.gc-evidence { margin-top: .78rem; padding: .65rem .8rem; border-radius: .65rem; background: #f5f5fb; }
+.gc-evidence p { margin: 0 0 .2rem; color: var(--gc-muted); font-size: .76rem; font-weight: 720; }
+.gc-evidence blockquote { margin: 0; padding: 0; border: 0; white-space: pre-wrap; font-size: .94rem; line-height: 1.5; }
+
+@media (max-width: 740px) {
+  .st-key-gc_workspace [data-testid="stHorizontalBlock"]:has(> [data-testid="stColumn"]) {
+    flex-direction: column;
+    gap: .85rem;
+  }
+  .st-key-gc_workspace [data-testid="stColumn"] { width: 100% !important; flex: none !important; }
+  .gc-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gc-score { grid-column: span 2; }
+}
+
+@media (max-width: 480px) {
+  [data-testid="stMainBlockContainer"] { padding-top: 2.65rem; }
+  .gc-hero { padding: 1.25rem; border-radius: 1.15rem; }
+  .gc-hero::after { top: -72%; opacity: .65; }
+  .gc-hero p { font-size: .94rem; }
+  .st-key-gc_workspace_header [data-testid="stElementContainer"]:has([data-testid="stSelectbox"]),
+  .st-key-gc_workspace [data-testid="stElementContainer"]:has([data-testid="stButton"]),
+  .st-key-gc_workspace_header [data-testid="stSelectbox"],
+  .st-key-gc_workspace [data-testid="stButton"],
+  .st-key-gc_workspace [data-testid="stButton"] button { width: 100% !important; }
+  .st-key-gc_workspace textarea { min-height: 10rem; }
+}

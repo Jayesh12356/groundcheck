@@ -1,0 +1,194 @@
+[
+  {
+    "id": "receipt-exact",
+    "category": "exact match",
+    "reference": "The billing portal stores itemized receipts. Paper statements are mailed on Fridays.",
+    "answer": "The billing portal stores itemized receipts.",
+    "expected": "supported"
+  },
+  {
+    "id": "serial-exact",
+    "category": "exact match",
+    "reference": "A serial number is required for repair intake.",
+    "answer": "A serial number is required for repair intake!",
+    "expected": "supported"
+  },
+  {
+    "id": "receipt-paraphrase",
+    "category": "paraphrase",
+    "reference": "A copy of the receipt is required for a claim.",
+    "answer": "Customers must provide a copy of the receipt to file a claim.",
+    "expected": "supported"
+  },
+  {
+    "id": "channel-paraphrase",
+    "category": "paraphrase",
+    "reference": "Telephone support is unavailable on Sundays.",
+    "answer": "Customers cannot reach support by phone on Sundays.",
+    "expected": "supported"
+  },
+  {
+    "id": "amount-format",
+    "category": "equivalent quantities and units",
+    "reference": "The transfer fee is exactly €4.50.",
+    "answer": "The transfer fee is €4.5.",
+    "expected": "supported"
+  },
+  {
+    "id": "duration-equivalence",
+    "category": "equivalent quantities and units",
+    "reference": "The locker reservation is exactly 90 minutes.",
+    "answer": "The locker reservation is exactly 1.5 hours.",
+    "expected": "supported"
+  },
+  {
+    "id": "business-day-duration",
+    "category": "equivalent quantities and units",
+    "reference": "The reimbursement window is exactly 1 business day.",
+    "answer": "The reimbursement window is exactly 24 hours.",
+    "expected": "unsupported",
+    "note": "A business-day policy is not a fixed elapsed duration."
+  },
+  {
+    "id": "deposit-amount",
+    "category": "numeric contradiction",
+    "reference": "The loaner deposit is exactly £15.",
+    "answer": "The loaner deposit is exactly £20.",
+    "expected": "contradicted"
+  },
+  {
+    "id": "incompatible-durations",
+    "category": "numeric contradiction",
+    "reference": "The pickup reservation is exactly 2 hours.",
+    "answer": "The pickup reservation is exactly 150 minutes.",
+    "expected": "contradicted"
+  },
+  {
+    "id": "cap-versus-exact",
+    "category": "limits and exact values",
+    "reference": "The restocking charge is at most £18.",
+    "answer": "The restocking charge is exactly £18.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "value-within-cap",
+    "category": "limits and exact values",
+    "reference": "The handling fee is exactly €2.",
+    "answer": "The handling fee is at most €3.",
+    "expected": "supported"
+  },
+  {
+    "id": "value-outside-cap",
+    "category": "limits and exact values",
+    "reference": "The surcharge is at most £9.",
+    "answer": "The surcharge is exactly £12.",
+    "expected": "contradicted"
+  },
+  {
+    "id": "cap-without-floor",
+    "category": "limits and exact values",
+    "reference": "The change in account credit is at most $30.",
+    "answer": "The change in account credit is at least $0.",
+    "expected": "unsupported",
+    "note": "A credit adjustment may be negative; an upper limit does not assert a floor."
+  },
+  {
+    "id": "negated-eligibility",
+    "category": "negation",
+    "reference": "Clearance accessories aren't eligible for exchanges.",
+    "answer": "Clearance accessories are eligible for exchanges.",
+    "expected": "contradicted"
+  },
+  {
+    "id": "negation-equivalence",
+    "category": "negation",
+    "reference": "The repair desk cannot accept cash.",
+    "answer": "The repair desk can't accept cash.",
+    "expected": "supported"
+  },
+  {
+    "id": "negation-quantifier",
+    "category": "negation",
+    "reference": "Priority service is not always available.",
+    "answer": "Priority service is never available.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "matching-condition",
+    "category": "conditional policy",
+    "reference": "The waiver is available if the order is delayed.",
+    "answer": "The waiver is available if the order is delayed.",
+    "expected": "supported"
+  },
+  {
+    "id": "reversed-under-condition",
+    "category": "conditional policy",
+    "reference": "Support can waive the fee if the delivery fails.",
+    "answer": "Support cannot waive the fee if the delivery fails.",
+    "expected": "contradicted"
+  },
+  {
+    "id": "condition-dropped",
+    "category": "conditional policy",
+    "reference": "Cancellations are free if the dispatch label is unused.",
+    "answer": "Cancellations are free.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "prose-heading-scope",
+    "category": "scope and qualifiers",
+    "reference": "For wholesale accounts only:\nReplacement pickups are free.\nThe packing fee is waived.",
+    "answer": "Replacement pickups are free.",
+    "expected": "unsupported",
+    "note": "The heading limits the rule to wholesale accounts."
+  },
+  {
+    "id": "different-plan",
+    "category": "scope and qualifiers",
+    "reference": "The cancellation notice period is exactly 7 days for trial plans.",
+    "answer": "The cancellation notice period is exactly 7 days for annual plans.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "wrong-date",
+    "category": "scope and qualifiers",
+    "reference": "The inspection fee was exactly £5 for January renewals.",
+    "answer": "The inspection fee was exactly £9 for February renewals.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "method-distractor",
+    "category": "high overlap",
+    "reference": "The support desk sends a tracking link by email after dispatch.",
+    "answer": "The support desk sends a tracking link by text after dispatch.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "actor-distractor",
+    "category": "high overlap",
+    "reference": "The warehouse team approves replacement requests for damaged parcels.",
+    "answer": "The billing team approves replacement requests for damaged parcels.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "off-topic",
+    "category": "off topic",
+    "reference": "The installment plan closes after the last scheduled payment.",
+    "answer": "Scotland has a saltire flag.",
+    "expected": "unsupported"
+  },
+  {
+    "id": "eligibility-chain",
+    "category": "multi-passage reasoning",
+    "reference": "All loaner routers ship on Fridays. Model R7 is a loaner router.",
+    "answer": "Model R7 ships on Fridays.",
+    "expected": "supported"
+  },
+  {
+    "id": "unconnected-premises",
+    "category": "multi-passage reasoning",
+    "reference": "All devices with a service tag qualify for collection. Tablet S4 has a serial number.",
+    "answer": "Tablet S4 qualifies for collection.",
+    "expected": "unsupported"
+  }
+]
