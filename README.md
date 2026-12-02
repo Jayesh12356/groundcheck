@@ -2,6 +2,10 @@
 
 GroundCheck checks individual claims in an AI-generated answer against a supplied reference. It returns a verdict, relevant reference passages when available, and a short explanation for each claim. The Python 3.11+ evaluator and CLI run locally with no runtime dependencies.
 
+**[Live Demo](https://groundcheck-ai.streamlit.app/)**
+
+Try GroundCheck directly in your browser without installing anything locally.
+
 ## Quick start
 
 From the project root, run the included customer support example:
